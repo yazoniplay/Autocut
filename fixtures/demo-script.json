@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "title": "The neighbor who never left",
+  "language": "en",
+  "povId": "me",
+  "characters": [
+    { "id": "me", "name": "You" },
+    { "id": "dana", "name": "Dana" }
+  ],
+  "messages": [
+    { "id": "m1", "senderId": "dana", "text": "Why is your kitchen light on? You're in Lisbon." },
+    { "id": "m2", "senderId": "me", "text": "It can't be. I locked everything.", "typingMs": 700 },
+    { "id": "m3", "senderId": "dana", "text": "Someone's at the window. They're waving.", "typingMs": 900, "emphasis": true },
+    { "id": "m4", "senderId": "me", "text": "Dana, don't go over there.", "typingMs": 500, "reaction": "shock" },
+    { "id": "m5", "senderId": "dana", "text": "Too late. She let me in. She says she's your sister.", "typingMs": 1100 },
+    { "id": "m6", "senderId": "me", "text": "I don't have a sister.", "typingMs": 1300, "delayMs": 600, "emphasis": true },
+    { "id": "m7", "senderId": "dana", "text": "Then why does she have your face?", "typingMs": 1000, "reaction": "skull" }
+  ]
+}
